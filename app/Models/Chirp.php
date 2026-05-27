@@ -13,6 +13,10 @@ class Chirp extends Model
     protected $fillable = [
         'message',
     ];
+	
+	protected $casts = [
+        'user_id' => 'integer',
+    ];
 
     public function user(): BelongsTo
     {
